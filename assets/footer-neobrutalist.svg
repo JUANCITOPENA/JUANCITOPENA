@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" role="img" aria-label="Footer Oficial Neo-Brutalist Ing. Juancito Peña Vizcaíno">
+  <!-- Hard Block Shadow -->
+  <rect x="12" y="12" width="1178" height="134" rx="10" fill="#000000"/>
+
+  <!-- Main White Container -->
+  <rect x="6" y="6" width="1178" height="134" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="3.5"/>
+
+  <!-- Left Black Accent Stripe -->
+  <path d="M 10 14 Q 10 10 14 10 L 22 10 L 22 136 L 14 136 Q 10 136 10 132 Z" fill="#000000"/>
+
+  <!-- Badge: PROYECTO OFICIAL JPV -->
+  <rect x="40" y="24" width="186" height="28" rx="4" fill="#000000"/>
+  <text x="133" y="43" text-anchor="middle" fill="#FFE600" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="900" letter-spacing="1">PROYECTO OFICIAL JPV</text>
+
+  <!-- Title -->
+  <text x="242" y="44" fill="#000000" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="900">Sistemas, Datos &amp; Arquitectura de Software</text>
+
+  <!-- Description -->
+  <text x="40" y="78" fill="#0F172A" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">Portafolio técnico y ecosistemas de grado industrial desarrollados bajo estándares de alto rendimiento, accesibilidad WCAG AAA y diseño Neo-Brutalist.</text>
+
+  <!-- Academic & Authorship Notice -->
+  <text x="40" y="112" fill="#000000" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">Aviso Académico &amp; Autoría: Diseñado, desarrollado y certificado por el Ing. Juancito Peña Vizcaíno · @JuancitoDevV · Todos los derechos reservados.</text>
+
+  <!-- Right Stamp -->
+  <rect x="980" y="34" width="180" height="78" rx="8" fill="#000000"/>
+  <rect x="975" y="29" width="180" height="78" rx="8" fill="#FFE600" stroke="#000000" stroke-width="2.5"/>
+  <text x="1065" y="57" text-anchor="middle" fill="#000000" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="900">ESTÁNDAR JPV PRO</text>
+  <text x="1065" y="77" text-anchor="middle" fill="#000000" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800">IA · DATOS · FULL STACK</text>
+  <text x="1065" y="96" text-anchor="middle" fill="#DA291C" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="900">SANTO DOMINGO · 2026</text>
+</svg>
