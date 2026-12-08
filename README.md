@@ -448,7 +448,7 @@
 ## 💡 Filosofía de Trabajo
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Los%20datos%20son%20el%20nuevo%20petr%C3%B3leo%2C%20pero%20la%20anal%C3%ADtica%20es%20el%20motor%20de%20combusti%C3%B3n&author=Ing.%20Juancito%20Pe%C3%B1a" alt="Filosofía de Trabajo" />
+  <img src="./assets/quotes-carousel-neobrutalist.svg" width="100%" alt="Carrusel Animado de Filosofía de Trabajo — 8 Frases de Programación y Motivación" />
 </div>
 
 ---

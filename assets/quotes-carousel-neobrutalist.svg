@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Carrusel Animado de Filosofía de Trabajo y Frases de Programación">
+  <style>
+    .slide {
+      opacity: 0;
+      animation: slideFade 56s ease-in-out infinite;
+    }
+    .s1 { animation-delay: 0s; }
+    .s2 { animation-delay: 7s; }
+    .s3 { animation-delay: 14s; }
+    .s4 { animation-delay: 21s; }
+    .s5 { animation-delay: 28s; }
+    .s6 { animation-delay: 35s; }
+    .s7 { animation-delay: 42s; }
+    .s8 { animation-delay: 49s; }
+
+    @keyframes slideFade {
+      0%     { opacity: 0; transform: translateY(10px); }
+      2%     { opacity: 1; transform: translateY(0px); }
+      10.5%  { opacity: 1; transform: translateY(0px); }
+      12.5%  { opacity: 0; transform: translateY(-10px); }
+      100%   { opacity: 0; transform: translateY(-10px); }
+    }
+
+    .progress {
+      animation: barFill 7s linear infinite;
+      transform-origin: 10px 200px;
+    }
+    @keyframes barFill {
+      0%   { transform: scaleX(0); }
+      100% { transform: scaleX(1); }
+    }
+
+    .quote-text {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      fill: #000000;
+    }
+    .quote-sub {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      fill: #000000;
+    }
+    .author-text {
+      font-family: 'Segoe UI', 'Fira Code', monospace;
+      font-size: 15px;
+      font-weight: 800;
+      fill: #0F172A;
+    }
+    .tag-text {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+  </style>
+
+  <!-- Hard Block Shadow -->
+  <rect x="14" y="14" width="1176" height="196" rx="12" fill="#000000"/>
+
+  <!-- Main Card -->
+  <rect x="6" y="6" width="1176" height="196" rx="12" fill="#FFFFFF" stroke="#000000" stroke-width="4"/>
+
+  <!-- Top Terminal Header -->
+  <path d="M 10 18 Q 10 10 18 10 L 1170 10 Q 1178 10 1178 18 L 1178 48 L 10 48 Z" fill="#000000"/>
+  <circle cx="34" cy="29" r="6" fill="#DA291C"/>
+  <circle cx="56" cy="29" r="6" fill="#FFE600"/>
+  <circle cx="78" cy="29" r="6" fill="#22C55E"/>
+  <text x="102" y="34" fill="#FFE600" font-family="'Segoe UI', 'Fira Code', monospace" font-size="13" font-weight="800" letter-spacing="1.2">FILOSOFÍA_DE_TRABAJO // INGENIERÍA · CÓDIGO · MOTIVACIÓN</text>
+  <text x="1156" y="34" text-anchor="end" fill="#FFFFFF" font-family="'Segoe UI', monospace" font-size="12" font-weight="700">8 FRASES · AUTO-PLAY</text>
+
+  <!-- Decorative Big Quote Mark -->
+  <text x="34" y="128" fill="#FFE600" stroke="#000000" stroke-width="2" font-family="Georgia, serif" font-size="84" font-weight="900">“</text>
+
+  <!-- SLIDE 1 -->
+  <g class="slide s1">
+    <rect x="102" y="66" width="112" height="24" rx="4" fill="#FFE600" stroke="#000000" stroke-width="2"/>
+    <text x="158" y="83" text-anchor="middle" fill="#000000" class="tag-text">DATA &amp; IA</text>
+    <text x="102" y="124" class="quote-text">Los datos son el nuevo petróleo, pero la analítica y la ingeniería</text>
+    <text x="102" y="152" class="quote-sub">son el verdadero motor de combustión.</text>
+    <text x="102" y="182" class="author-text">— Ing. Juancito Peña Vizcaíno · [ 01 / 08 ]</text>
+  </g>
+
+  <!-- SLIDE 2 -->
+  <g class="slide s2">
+    <rect x="102" y="66" width="128" height="24" rx="4" fill="#000000"/>
+    <text x="166" y="83" text-anchor="middle" fill="#FFFFFF" class="tag-text">INGENIERÍA</text>
+    <text x="102" y="124" class="quote-text">Hablar es barato. Muéstrame el código.</text>
+    <text x="102" y="152" class="quote-sub">La ejecución técnica siempre supera a la teoría sin práctica.</text>
+    <text x="102" y="182" class="author-text">— Linus Torvalds (Creador de Linux &amp; Git) · [ 02 / 08 ]</text>
+  </g>
+
+  <!-- SLIDE 3 -->
+  <g class="slide s3">
+    <rect x="102" y="66" width="128" height="24" rx="4" fill="#0D6EFD" stroke="#000000" stroke-width="2"/>
+    <text x="166" y="83" text-anchor="middle" fill="#FFFFFF" class="tag-text">CLEAN CODE</text>
+    <text x="102" y="124" class="quote-text">Cualquier tonto escribe código que una máquina entiende.</text>
+    <text x="102" y="152" class="quote-sub">Los buenos programadores escriben código que los humanos entienden.</text>
+    <text x="102" y="182" class="author-text">— Martin Fowler · [ 03 / 08 ]</text>
+  </g>
+
+  <!-- SLIDE 4 -->
+  <g class="slide s4">
+    <rect x="102" y="66" width="134" height="24" rx="4" fill="#DA291C" stroke="#000000" stroke-width="2"/>
+    <text x="169" y="83" text-anchor="middle" fill="#FFFFFF" class="tag-text">INNOVACIÓN</text>
+    <text x="102" y="124" class="quote-text">La mejor forma de predecir el futuro es inventarlo.</text>
+    <text x="102" y="152" class="quote-sub">Construye hoy las herramientas que el mundo necesitará mañana.</text>
+    <text x="102" y="182" class="author-text">— Alan Kay · [ 04 / 08 ]</text>
+  </g>
+
+  <!-- SLIDE 5 -->
+  <g class="slide s5">
+    <rect x="102" y="66" width="144" height="24" rx="4" fill="#FFE600" stroke="#000000" stroke-width="2"/>
+    <text x="174" y="83" text-anchor="middle" fill="#000000" class="tag-text">ARQUITECTURA</text>
+    <text x="102" y="124" class="quote-text">La única manera de ir rápido es hacer las cosas bien.</text>
+    <text x="102" y="152" class="quote-sub">El código limpio y la buena arquitectura son la mayor ventaja competitiva.</text>
+    <text x="102" y="182" class="author-text">— Robert C. Martin (Uncle Bob) · [ 05 / 08 ]</text>
+  </g>
+
+  <!-- SLIDE 6 -->
+  <g class="slide s6">
+    <rect x="102" y="66" width="134" height="24" rx="4" fill="#000000"/>
+    <text x="169" y="83" text-anchor="middle" fill="#FFE600" class="tag-text">MENTALIDAD</text>
+    <text x="102" y="124" class="quote-text">La frase más peligrosa en tecnología es: “siempre lo hemos hecho así”.</text>
+    <text x="102" y="152" class="quote-sub">Cuestiona el estándar, investiga y evoluciona constantemente.</text>
+    <text x="102" y="182" class="author-text">— Grace Hopper (Pionera de la Computación) · [ 06 / 08 ]</text>
+  </g>
+
+  <!-- SLIDE 7 -->
+  <g class="slide s7">
+    <rect x="102" y="66" width="134" height="24" rx="4" fill="#0D6EFD" stroke="#000000" stroke-width="2"/>
+    <text x="169" y="83" text-anchor="middle" fill="#FFFFFF" class="tag-text">ALGORITMOS</text>
+    <text x="102" y="124" class="quote-text">Primero haz que funcione, luego hazlo correcto y después hazlo rápido.</text>
+    <text x="102" y="152" class="quote-sub">La claridad lógica precede siempre al rendimiento extremo.</text>
+    <text x="102" y="182" class="author-text">— Kent Beck · [ 07 / 08 ]</text>
+  </g>
+
+  <!-- SLIDE 8 -->
+  <g class="slide s8">
+    <rect x="102" y="66" width="152" height="24" rx="4" fill="#DA291C" stroke="#000000" stroke-width="2"/>
+    <text x="178" y="83" text-anchor="middle" fill="#FFFFFF" class="tag-text">MOTIVACIÓN JPV</text>
+    <text x="102" y="124" class="quote-text">El aprendizaje real nace en los retos: casos de uso reales,</text>
+    <text x="102" y="152" class="quote-sub">pruebas rigurosas y código que resuelve problemas del mundo real.</text>
+    <text x="102" y="182" class="author-text">— Ing. Juancito Peña · Docente &amp; @JuancitoDevV · [ 08 / 08 ]</text>
+  </g>
+
+  <!-- Bottom Animated Progress Bar -->
+  <rect x="10" y="194" width="1168" height="6" fill="#E2E8F0"/>
+  <rect class="progress" x="10" y="194" width="1168" height="6" fill="#000000"/>
+</svg>
