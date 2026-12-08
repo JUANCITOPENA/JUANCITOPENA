@@ -360,82 +360,184 @@
 
 ---
 
-## 🎥 Top 10 Mejores Videos Educativos — Canal [@JuancitoDevV](https://www.youtube.com/@JuancitoDevV)
+## 🎥 Top 20 Mejores Videos Educativos — Canal [@JuancitoDevV](https://www.youtube.com/@JuancitoDevV)
 
-> **Desarrollo Web · APIs & IA · Sistemas con .NET MAUI, C# & SQL Server · Power BI**
+> **Los videos de mayor impacto del canal organizados por ruta temática:** IA & Agentes · .NET MAUI & C# · Desarrollo Web & APIs · Power BI & SQL Server · Python & Data Science.
 
+<details open>
+<summary><b>🤖 1. IA Generativa, Agentes Autónomos, MCP &amp; APIs</b></summary>
+<br/>
 <table align="center">
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=fGhXVi080a0">
-        <img src="https://img.youtube.com/vi/fGhXVi080a0/mqdefault.jpg" width="95%" alt="Sistema de Ventas CRUD y Login en .NET MAUI y SQL Server"/>
-        <br/><b>#1 · Sistema de Ventas: CRUD + Login en .NET MAUI y SQL Server desde Cero</b>
+      <a href="https://www.youtube.com/watch?v=YukEEy_syOk">
+        <img src="https://img.youtube.com/vi/YukEEy_syOk/mqdefault.jpg" width="95%" alt="Agentes IA MCP y N8N Sin Humo"/>
+        <br/><b>#1 · ¿Expertos en IA? La Verdad sobre Agentes, MCP y N8N (Sin Humo)</b>
       </a>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=pn4ZTSpeHwE">
-        <img src="https://img.youtube.com/vi/pn4ZTSpeHwE/mqdefault.jpg" width="95%" alt="CRUD en .NET MAUI con SQL Server y QuestPDF Arquitectura 3 Capas"/>
-        <br/><b>#2 · CRUD en .NET MAUI con SQL Server y QuestPDF — Arquitectura de 3 Capas</b>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=SBBgtgDXx-0">
-        <img src="https://img.youtube.com/vi/SBBgtgDXx-0/mqdefault.jpg" width="95%" alt="Login Seguro en .NET MAUI y SQL Server con Roles"/>
-        <br/><b>#3 · Login Seguro en .NET MAUI + SQL Server — Autenticación con Roles</b>
-      </a>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=ESRd6tdpXQc">
-        <img src="https://img.youtube.com/vi/ESRd6tdpXQc/mqdefault.jpg" width="95%" alt="C# en Consola y Transición a .NET MAUI"/>
-        <br/><b>#4 · C# en Consola: Datos, Variables y Operadores + Transición a .NET MAUI</b>
+      <a href="https://www.youtube.com/watch?v=7nsKPKW4Szc">
+        <img src="https://img.youtube.com/vi/7nsKPKW4Szc/mqdefault.jpg" width="95%" alt="Qué es una API explicado en 2 minutos"/>
+        <br/><b>#2 · ¿Qué es una API? Explicado Claro y al Grano en 2 Minutos</b>
       </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
       <a href="https://www.youtube.com/watch?v=l-O3jIt6eng">
-        <img src="https://img.youtube.com/vi/l-O3jIt6eng/mqdefault.jpg" width="95%" alt="Gemini CLI Python Gemini API Agente de IA y App Web JS"/>
-        <br/><b>#5 · Gemini CLI + Python + Gemini API: Agente de IA y App Web en JavaScript</b>
+        <img src="https://img.youtube.com/vi/l-O3jIt6eng/mqdefault.jpg" width="95%" alt="Gemini CLI Python Gemini API Agente de IA"/>
+        <br/><b>#3 · Gemini CLI + Python + Gemini API: Agente de IA y App Web JS</b>
       </a>
     </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=f5vtXo85XS4">
-        <img src="https://img.youtube.com/vi/f5vtXo85XS4/mqdefault.jpg" width="95%" alt="Interfaz Web Personalizada con API de Google HTML CSS JS"/>
-        <br/><b>#6 · Creando una Interfaz Web Personalizada con Google API (HTML, CSS y JS)</b>
-      </a>
-    </td>
-  </tr>
-  <tr>
     <td align="center" width="50%" valign="top">
       <a href="https://www.youtube.com/watch?v=5KaP4W0kVEQ">
         <img src="https://img.youtube.com/vi/5KaP4W0kVEQ/mqdefault.jpg" width="95%" alt="Tu Propia IA desde Cero con Gemini API"/>
-        <br/><b>#7 · Tu Propia IA desde Cero con Gemini API: Interfaz Cyberpunk, Voz y Datos</b>
-      </a>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=9Ran28Lw7T4">
-        <img src="https://img.youtube.com/vi/9Ran28Lw7T4/mqdefault.jpg" width="95%" alt="Dashboard 360 Web con JS HTML CSS Bootstrap ApexCharts"/>
-        <br/><b>#8 · Dashboard 360° Web con JavaScript, HTML5, CSS3, Bootstrap y ApexCharts</b>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=oYVpDZY9TGo">
-        <img src="https://img.youtube.com/vi/oYVpDZY9TGo/mqdefault.jpg" width="95%" alt="Crea Proyectos Web con IA Gemini y Despliega en Vercel"/>
-        <br/><b>#9 · Crea Proyectos Web con IA Gemini y Despliega en Vercel de Forma Segura</b>
-      </a>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=_jy5z4TwHKQ">
-        <img src="https://img.youtube.com/vi/_jy5z4TwHKQ/mqdefault.jpg" width="95%" alt="Dashboard de Inventario en Power BI DAX y Power Query"/>
-        <br/><b>#10 · Reto #1: Dashboard de Inventario en Power BI, DAX y Power Query</b>
+        <br/><b>#4 · Tu Propia IA desde Cero con Gemini API: Interfaz Cyberpunk, Voz y Datos</b>
       </a>
     </td>
   </tr>
 </table>
+</details>
+
+<details open>
+<summary><b>📲 2. Sistemas Empresariales con .NET MAUI, C# &amp; SQL Server</b></summary>
+<br/>
+<table align="center">
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=pn4ZTSpeHwE">
+        <img src="https://img.youtube.com/vi/pn4ZTSpeHwE/mqdefault.jpg" width="95%" alt="CRUD en .NET MAUI con SQL Server y QuestPDF"/>
+        <br/><b>#5 · CRUD en .NET MAUI con SQL Server y QuestPDF — Arquitectura de 3 Capas</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=fGhXVi080a0">
+        <img src="https://img.youtube.com/vi/fGhXVi080a0/mqdefault.jpg" width="95%" alt="Sistema de Ventas CRUD y Login en .NET MAUI"/>
+        <br/><b>#6 · Sistema de Ventas: CRUD + Login en .NET MAUI y SQL Server desde Cero</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=SBBgtgDXx-0">
+        <img src="https://img.youtube.com/vi/SBBgtgDXx-0/mqdefault.jpg" width="95%" alt="Login Seguro en .NET MAUI con Roles"/>
+        <br/><b>#7 · Login Seguro en .NET MAUI + SQL Server — Autenticación con Roles</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=IJ205B1QYwM">
+        <img src="https://img.youtube.com/vi/IJ205B1QYwM/mqdefault.jpg" width="95%" alt="Guía Definitiva Login y CRUD en .NET MAUI"/>
+        <br/><b>#8 · Guía Definitiva: Login + CRUD con Roles en .NET MAUI + SQL Server</b>
+      </a>
+    </td>
+  </tr>
+</table>
+</details>
+
+<details open>
+<summary><b>🌐 3. Desarrollo Web Full Stack, E-Commerce &amp; Dashboards JS</b></summary>
+<br/>
+<table align="center">
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=Q-UQ0PhWzgU">
+        <img src="https://img.youtube.com/vi/Q-UQ0PhWzgU/mqdefault.jpg" width="95%" alt="E-Commerce desde Cero con Gemini y Antigravity CLI"/>
+        <br/><b>#9 · Gemini 3.1 Pro a Prueba: ¡Crea tu E-Commerce con IA y Antigravity CLI!</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=TqqODDYtkIM">
+        <img src="https://img.youtube.com/vi/TqqODDYtkIM/mqdefault.jpg" width="95%" alt="SPA de Autos Premium con HTML CSS JS Bootstrap"/>
+        <br/><b>#10 · Gemini vs AI Studio vs Antigravity CLI: SPA de Autos Premium Web</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=9Ran28Lw7T4">
+        <img src="https://img.youtube.com/vi/9Ran28Lw7T4/mqdefault.jpg" width="95%" alt="Dashboard 360 Web con JS Bootstrap ApexCharts"/>
+        <br/><b>#11 · Dashboard 360° Web con JavaScript, HTML5, CSS3, Bootstrap y ApexCharts</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=oYVpDZY9TGo">
+        <img src="https://img.youtube.com/vi/oYVpDZY9TGo/mqdefault.jpg" width="95%" alt="Crea Proyectos Web con IA Gemini y Despliega en Vercel"/>
+        <br/><b>#12 · Crea Proyectos Web con IA Gemini y Despliega en Vercel de Forma Segura</b>
+      </a>
+    </td>
+  </tr>
+</table>
+</details>
+
+<details open>
+<summary><b>📊 4. SQL Server, Power BI &amp; Analítica Empresarial</b></summary>
+<br/>
+<table align="center">
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=yMv8ks9rvRo">
+        <img src="https://img.youtube.com/vi/yMv8ks9rvRo/mqdefault.jpg" width="95%" alt="Ejercicios y Consultas SQL Server"/>
+        <br/><b>#13 · SQL Server: Ejercicios, Consultas, Tablas, Relaciones y Vistas</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=DhxNFmjGD9U">
+        <img src="https://img.youtube.com/vi/DhxNFmjGD9U/mqdefault.jpg" width="95%" alt="Introducción a SQL Server y CRUD"/>
+        <br/><b>#14 · Introducción a SQL Server: Fundamentos de Bases de Datos y CRUD</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=i6_LsMcXgIk">
+        <img src="https://img.youtube.com/vi/i6_LsMcXgIk/mqdefault.jpg" width="95%" alt="Dashboard NPS en Power BI con DAX HTML y CSS"/>
+        <br/><b>#15 · Dashboard NPS en Power BI: La Magia de DAX + HTML + CSS</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=stP7Ixz3dpY">
+        <img src="https://img.youtube.com/vi/stP7Ixz3dpY/mqdefault.jpg" width="95%" alt="Dashboard Financiero Automático Python Power BI GitHub"/>
+        <br/><b>#16 · Dashboard Financiero Automático: Python + Power BI + GitHub + Yahoo</b>
+      </a>
+    </td>
+  </tr>
+</table>
+</details>
+
+<details open>
+<summary><b>🐍 5. Python, Streamlit, Data Science &amp; Excel + IA</b></summary>
+<br/>
+<table align="center">
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=_yMSG7q2DV8">
+        <img src="https://img.youtube.com/vi/_yMSG7q2DV8/mqdefault.jpg" width="95%" alt="Del Caos a Python Historia Secreta de los Lenguajes"/>
+        <br/><b>#17 · Del Caos a Python: La Historia Secreta de los Lenguajes de Programación</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=_KYJRZ_uG58">
+        <img src="https://img.youtube.com/vi/_KYJRZ_uG58/mqdefault.jpg" width="95%" alt="Dashboard en Tiempo Real con IA Python y Streamlit"/>
+        <br/><b>#18 · Análisis en Tiempo Real: Dashboard Inteligente con IA, Python y Streamlit</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=_jy5z4TwHKQ">
+        <img src="https://img.youtube.com/vi/_jy5z4TwHKQ/mqdefault.jpg" width="95%" alt="Reto Dashboard de Inventario Power BI DAX"/>
+        <br/><b>#19 · Reto #1: Dashboard de Inventario en Power BI, DAX y Power Query</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=lO2WnYt3moY">
+        <img src="https://img.youtube.com/vi/lO2WnYt3moY/mqdefault.jpg" width="95%" alt="Excel + IA Fórmulas BUSCARX y Dashboard en Vivo"/>
+        <br/><b>#20 · Excel + IA: Fórmulas, BUSCARX, Tablas, Gráficos y Dashboard en Vivo</b>
+      </a>
+    </td>
+  </tr>
+</table>
+</details>
 
 <p align="center">
   <a href="https://www.youtube.com/@JuancitoDevV?sub_confirmation=1">
