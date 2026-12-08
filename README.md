@@ -129,7 +129,7 @@
 
 ---
 
-## 🏆 Top 10 Mejores Repositorios
+## 🏆 Top 20 Mejores Repositorios & Plataformas en Vivo
 
 <table>
   <thead>
@@ -211,6 +211,76 @@
       <td><a href="https://github.com/JUANCITOPENA/dragon-ball-project_react"><b>dragon-ball-project_react</b></a><br/>★8 · SPA interactiva en React con consumo de API REST y despliegue productivo en Vercel.</td>
       <td align="center"><code>React</code><br/><code>REST API</code></td>
       <td align="center"><a href="https://dragon-ball-project-react.vercel.app"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/dragon-ball-project_react">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>11</b></td>
+      <td align="center" width="155"><a href="https://manual-interactivo-domina-c-de-cero.vercel.app/"><img src="./assets/thumbs/repo-11-domina-csharp.jpg" width="145" alt="Manual Interactivo Domina C# de Cero"/></a></td>
+      <td><a href="https://manual-interactivo-domina-c-de-cero.vercel.app/"><b>Manual Interactivo: Domina C# de Cero</b></a><br/>Plataforma educativa interactiva paso a paso para dominar C# y el ecosistema .NET desde cero.</td>
+      <td align="center"><code>C#</code><br/><code>.NET</code></td>
+      <td align="center"><a href="https://manual-interactivo-domina-c-de-cero.vercel.app/"><b>Demo</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>12</b></td>
+      <td align="center" width="155"><a href="https://algoritmos-computaciones-jpv.vercel.app/"><img src="./assets/thumbs/repo-12-algoritmos-jpv.jpg" width="145" alt="Algoritmos Computacionales JPV"/></a></td>
+      <td><a href="https://algoritmos-computaciones-jpv.vercel.app/"><b>Algoritmos Computacionales JPV</b></a><br/>Portal maestro de fundamentos de programación, lógica algorítmica y casos prácticos interactivos.</td>
+      <td align="center"><code>Algoritmos</code><br/><code>Lógica</code></td>
+      <td align="center"><a href="https://algoritmos-computaciones-jpv.vercel.app/"><b>Demo</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>13</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/shopmaster-ecommerce-ia/"><img src="./assets/thumbs/repo-13-shopmaster-ia.jpg" width="145" alt="ShopMaster E-Commerce IA"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/shopmaster-ecommerce-ia"><b>shopmaster-ecommerce-ia</b></a><br/>Tienda Virtual E-Commerce con FakeStore API, carrito en LocalStorage y generación de ticket térmico.</td>
+      <td align="center"><code>JavaScript</code><br/><code>REST API</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/shopmaster-ecommerce-ia/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/shopmaster-ecommerce-ia">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>14</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/catalogo-vehiculos-premium/"><img src="./assets/thumbs/repo-14-catalogo-vehiculos.jpg" width="145" alt="Catálogo Vehículos Premium"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/catalogo-vehiculos-premium"><b>catalogo-vehiculos-premium</b></a><br/>Luxury Motors Elite Corp — Sistema E-Commerce y alquiler de vehículos premium con filtros dinámicos.</td>
+      <td align="center"><code>JavaScript</code><br/><code>UI/UX</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/catalogo-vehiculos-premium/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/catalogo-vehiculos-premium">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>15</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/ANTIGRAVITY_JPV_CLI_AGENT/"><img src="./assets/screenshots/antigravity-cli-agent.jpg" width="145" alt="Antigravity JPV CLI Agent"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/ANTIGRAVITY_JPV_CLI_AGENT"><b>ANTIGRAVITY_JPV_CLI_AGENT</b></a><br/>Portal técnico del ecosistema de agentes autónomos, automatización de ingeniería y flujos CLI.</td>
+      <td align="center"><code>Agentes IA</code><br/><code>CLI</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/ANTIGRAVITY_JPV_CLI_AGENT/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/ANTIGRAVITY_JPV_CLI_AGENT">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>16</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/prueba-tecnica-sql-telecom-multimotor/"><img src="./assets/screenshots/sql-telecom-multimotor.jpg" width="145" alt="SQL Telecom Multi-Motor"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/prueba-tecnica-sql-telecom-multimotor"><b>prueba-tecnica-sql-telecom-multimotor</b></a><br/>Plataforma integral y prueba técnica de bases de datos y pipeline lógico multi-motor telecom.</td>
+      <td align="center"><code>SQL</code><br/><code>Data Eng</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/prueba-tecnica-sql-telecom-multimotor/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/prueba-tecnica-sql-telecom-multimotor">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>17</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/VentasApp_Tienda742/"><img src="./assets/thumbs/repo-17-ventasapp-maui.jpg" width="145" alt="VentasApp Tienda742 .NET MAUI"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/VentasApp_Tienda742"><b>VentasApp_Tienda742</b></a><br/>Sistema de Ventas, Facturación POS y Reportes PDF en .NET MAUI con SQL Server y QuestPDF.</td>
+      <td align="center"><code>.NET MAUI</code><br/><code>SQL Server</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/VentasApp_Tienda742/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/VentasApp_Tienda742">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>18</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/Manual-Pedagogico-ETL-PowerQuery-Excel/"><img src="./assets/thumbs/repo-18-etl-powerquery.jpg" width="145" alt="Manual ETL Power Query Excel"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/Manual-Pedagogico-ETL-PowerQuery-Excel"><b>Manual-Pedagogico-ETL-PowerQuery-Excel</b></a><br/>Manual maestro pedagógico ETL para Power Query, Microsoft Excel 365 y gobernanza de datos.</td>
+      <td align="center"><code>Power Query</code><br/><code>Excel 365</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/Manual-Pedagogico-ETL-PowerQuery-Excel/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/Manual-Pedagogico-ETL-PowerQuery-Excel">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>19</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/Simulador_de_LLM_en_3D_Tokenizaci-n_Embeddings_Predicci-n/"><img src="./assets/thumbs/repo-19-simulador-llm-3d.jpg" width="145" alt="Simulador LLM en 3D"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/Simulador_de_LLM_en_3D_Tokenizaci-n_Embeddings_Predicci-n"><b>Simulador_de_LLM_en_3D</b></a><br/>Simulador interactivo en 3D de cómo funcionan los LLMs: Tokenización, Embeddings y Predicción.</td>
+      <td align="center"><code>IA / LLMs</code><br/><code>WebGL 3D</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/Simulador_de_LLM_en_3D_Tokenizaci-n_Embeddings_Predicci-n/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/Simulador_de_LLM_en_3D_Tokenizaci-n_Embeddings_Predicci-n">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>20</b></td>
+      <td align="center" width="155"><a href="https://portal-noticias-gold-v2.vercel.app"><img src="./assets/thumbs/repo-20-aurum-news.jpg" width="145" alt="AURUM NEWS V2"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/portal-noticias-gold-v2"><b>portal-noticias-gold-v2 (AURUM NEWS)</b></a><br/>Portal de noticias global de alto estándar editorial con diseño moderno y consumo de APIs.</td>
+      <td align="center"><code>JavaScript</code><br/><code>News API</code></td>
+      <td align="center"><a href="https://portal-noticias-gold-v2.vercel.app"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/portal-noticias-gold-v2">Repo</a></td>
     </tr>
   </tbody>
 </table>
