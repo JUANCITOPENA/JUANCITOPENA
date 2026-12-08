@@ -131,18 +131,89 @@
 
 ## 🏆 Top 10 Mejores Repositorios
 
-| # | Repositorio | Área / Stack | Impacto & Descripción | Acceso |
-| :-: | :--- | :--- | :--- | :-: |
-| **01** | [**JPV_PyStudio**](https://github.com/JUANCITOPENA/JPV_PyStudio) | `Python` `WASM` `JS` | IDE panorámico de Python & Data Science en el navegador con Pyodide, gráficas y Gemini | [Demo](https://juancitopena.github.io/JPV_PyStudio/) |
-| **02** | [**RECURSOS-DE-BASE-DE-DATOS-Y-DATOS-CURSOS-SQL-SERVER-Y-ANALISIS-DE-DATOS**](https://github.com/JUANCITOPENA/RECURSOS-DE-BASE-DE-DATOS-Y-DATOS-CURSOS-SQL-SERVER-Y-ANALISIS-DE-DATOS) | `T-SQL` `SQL Server` `BI` | ★10 · Biblioteca maestra de recursos, scripts y bases de datos para SQL Server y Analítica | [Repo](https://github.com/JUANCITOPENA/RECURSOS-DE-BASE-DE-DATOS-Y-DATOS-CURSOS-SQL-SERVER-Y-ANALISIS-DE-DATOS) |
-| **03** | [**BASE-DE-DATOS-PARA-PRUEBAS-EN-SQL-SERVER-CSV-XLSX-JSON**](https://github.com/JUANCITOPENA/BASE-DE-DATOS-PARA-PRUEBAS-EN-SQL-SERVER-CSV-XLSX-JSON) | `T-SQL` `CSV` `JSON` | ★6 · Datasets empresariales listos para SQL Server, Power BI, Excel y Python | [Repo](https://github.com/JUANCITOPENA/BASE-DE-DATOS-PARA-PRUEBAS-EN-SQL-SERVER-CSV-XLSX-JSON) |
-| **04** | [**EL_MEJOR_DASHBOARD_DE_NPS_QUE_VERAS_HOY_POWER_BI_HTML5_SVG**](https://github.com/JUANCITOPENA/EL_MEJOR_DASHBOARD_DE_NPS_QUE_VERAS_HOY_POWER_BI_HTML5_SVG) | `Power BI` `HTML5` `SVG` | ★5 · Dashboard ejecutivo de NPS combinando DAX avanzado con visuales HTML5/SVG | [Repo](https://github.com/JUANCITOPENA/EL_MEJOR_DASHBOARD_DE_NPS_QUE_VERAS_HOY_POWER_BI_HTML5_SVG) |
-| **05** | [**MI_App_IA_Con_API-_de_Google**](https://github.com/JUANCITOPENA/MI_App_IA_Con_API-_de_Google) | `Gemini API` `Node.js` | ★5 · Aplicación Full Stack de IA generativa conectada a la API de Google | [Repo](https://github.com/JUANCITOPENA/MI_App_IA_Con_API-_de_Google) |
-| **06** | [**curso-python-data-science-streamlit-pro**](https://github.com/JUANCITOPENA/curso-python-data-science-streamlit-pro) | `Python` `Streamlit` `ML` | Manual definitivo y plataforma con 30 dashboards de Data Science & ML | [Demo](https://curso-python-data-science-streamlit.vercel.app) |
-| **07** | [**jpv-remote-jobs-radar**](https://github.com/JUANCITOPENA/jpv-remote-jobs-radar) | `Flutter` `IA` `JS` | Radar Neo-Brutalist de empleos remotos y noticias con motor de afinidad IA | [Demo](https://juancitopena.github.io/jpv-remote-jobs-radar/) |
-| **08** | [**CafeLaEsquinaApp**](https://github.com/JUANCITOPENA/CafeLaEsquinaApp) | `.NET MAUI 10` `C#` `SQL` | App móvil logística de inventario con escáner óptico QR/barras y análisis Pareto ABC | [Repo](https://github.com/JUANCITOPENA/CafeLaEsquinaApp) |
-| **09** | [**enciclopedia-algoritmos-big-o-3d**](https://github.com/JUANCITOPENA/enciclopedia-algoritmos-big-o-3d) | `3D` `Algoritmos` `JS` | ALGO-MATRIX 3D: laboratorio interactivo de algoritmos y complejidad Big-O | [Demo](https://juancitopena.github.io/enciclopedia-algoritmos-big-o-3d/) |
-| **10** | [**dragon-ball-project_react**](https://github.com/JUANCITOPENA/dragon-ball-project_react) | `React` `API` `CSS` | ★8 · SPA interactiva en React con consumo de API REST y despliegue en Vercel | [Demo](https://dragon-ball-project-react.vercel.app) |
+<table>
+  <thead>
+    <tr>
+      <th align="center">#</th>
+      <th align="center">Vista Previa</th>
+      <th align="left">Repositorio &amp; Descripción</th>
+      <th align="center">Stack</th>
+      <th align="center">Acceso</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>01</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/JPV_PyStudio/"><img src="./assets/screenshots/jpv-pystudio.jpg" width="145" alt="JPV PyStudio"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/JPV_PyStudio"><b>JPV_PyStudio</b></a><br/>IDE panorámico de Python &amp; Data Science 100% en navegador (WebAssembly / Pyodide + Gemini).</td>
+      <td align="center"><code>Python</code><br/><code>WASM</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/JPV_PyStudio/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/JPV_PyStudio">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>02</b></td>
+      <td align="center" width="155"><a href="https://github.com/JUANCITOPENA/RECURSOS-DE-BASE-DE-DATOS-Y-DATOS-CURSOS-SQL-SERVER-Y-ANALISIS-DE-DATOS"><img src="./assets/thumbs/repo-02-sql-recursos.jpg" width="145" alt="Recursos SQL Server"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/RECURSOS-DE-BASE-DE-DATOS-Y-DATOS-CURSOS-SQL-SERVER-Y-ANALISIS-DE-DATOS"><b>RECURSOS-SQL-SERVER-Y-ANALISIS-DE-DATOS</b></a><br/>★10 · Biblioteca maestra de scripts, modelos y bases de datos para SQL Server y BI.</td>
+      <td align="center"><code>T-SQL</code><br/><code>SQL Server</code></td>
+      <td align="center"><a href="https://github.com/JUANCITOPENA/RECURSOS-DE-BASE-DE-DATOS-Y-DATOS-CURSOS-SQL-SERVER-Y-ANALISIS-DE-DATOS"><b>Repo</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>03</b></td>
+      <td align="center" width="155"><a href="https://github.com/JUANCITOPENA/BASE-DE-DATOS-PARA-PRUEBAS-EN-SQL-SERVER-CSV-XLSX-JSON"><img src="./assets/thumbs/repo-03-sql-datasets.jpg" width="145" alt="Datasets SQL Server"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/BASE-DE-DATOS-PARA-PRUEBAS-EN-SQL-SERVER-CSV-XLSX-JSON"><b>BASE-DE-DATOS-PRUEBAS-SQL-CSV-XLSX-JSON</b></a><br/>★6 · Datasets empresariales listos para SQL Server, Power BI, Excel y Python.</td>
+      <td align="center"><code>T-SQL</code><br/><code>CSV/JSON</code></td>
+      <td align="center"><a href="https://github.com/JUANCITOPENA/BASE-DE-DATOS-PARA-PRUEBAS-EN-SQL-SERVER-CSV-XLSX-JSON"><b>Repo</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>04</b></td>
+      <td align="center" width="155"><a href="https://github.com/JUANCITOPENA/EL_MEJOR_DASHBOARD_DE_NPS_QUE_VERAS_HOY_POWER_BI_HTML5_SVG"><img src="./assets/thumbs/repo-04-nps-pbi.jpg" width="145" alt="Dashboard NPS Power BI"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/EL_MEJOR_DASHBOARD_DE_NPS_QUE_VERAS_HOY_POWER_BI_HTML5_SVG"><b>DASHBOARD_NPS_POWER_BI_HTML5_SVG</b></a><br/>★5 · Dashboard ejecutivo de NPS combinando DAX avanzado con visuales HTML5/SVG.</td>
+      <td align="center"><code>Power BI</code><br/><code>HTML5/SVG</code></td>
+      <td align="center"><a href="https://github.com/JUANCITOPENA/EL_MEJOR_DASHBOARD_DE_NPS_QUE_VERAS_HOY_POWER_BI_HTML5_SVG"><b>Repo</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>05</b></td>
+      <td align="center" width="155"><a href="https://github.com/JUANCITOPENA/MI_App_IA_Con_API-_de_Google"><img src="./assets/thumbs/repo-05-ia-google.jpg" width="145" alt="App IA Google API"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/MI_App_IA_Con_API-_de_Google"><b>MI_App_IA_Con_API-_de_Google</b></a><br/>★5 · Aplicación Full Stack de IA generativa conectada a Google Gemini API y Node.js.</td>
+      <td align="center"><code>Gemini API</code><br/><code>Node.js</code></td>
+      <td align="center"><a href="https://github.com/JUANCITOPENA/MI_App_IA_Con_API-_de_Google"><b>Repo</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>06</b></td>
+      <td align="center" width="155"><a href="https://curso-python-data-science-streamlit.vercel.app"><img src="./assets/screenshots/curso-python-streamlit.jpg" width="145" alt="Curso Python Streamlit"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/curso-python-data-science-streamlit-pro"><b>curso-python-data-science-streamlit-pro</b></a><br/>Manual definitivo y plataforma con 30 dashboards interactivos de Data Science &amp; ML.</td>
+      <td align="center"><code>Python</code><br/><code>Streamlit</code></td>
+      <td align="center"><a href="https://curso-python-data-science-streamlit.vercel.app"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/curso-python-data-science-streamlit-pro">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>07</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/jpv-remote-jobs-radar/"><img src="./assets/screenshots/jpv-remote-jobs-radar.jpg" width="145" alt="JPV Remote Jobs Radar"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/jpv-remote-jobs-radar"><b>jpv-remote-jobs-radar</b></a><br/>Radar Neo-Brutalist de empleos 100% remotos y noticias tech con motor de afinidad IA.</td>
+      <td align="center"><code>Flutter</code><br/><code>IA / JS</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/jpv-remote-jobs-radar/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/jpv-remote-jobs-radar">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>08</b></td>
+      <td align="center" width="155"><a href="https://github.com/JUANCITOPENA/CafeLaEsquinaApp"><img src="./assets/thumbs/repo-08-cafe-maui.jpg" width="145" alt="CafeLaEsquinaApp .NET MAUI"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/CafeLaEsquinaApp"><b>CafeLaEsquinaApp</b></a><br/>App móvil logística de inventario con escáner óptico QR/barras y análisis Pareto ABC.</td>
+      <td align="center"><code>.NET MAUI</code><br/><code>C# / SQL</code></td>
+      <td align="center"><a href="https://github.com/JUANCITOPENA/CafeLaEsquinaApp"><b>Repo</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>09</b></td>
+      <td align="center" width="155"><a href="https://juancitopena.github.io/enciclopedia-algoritmos-big-o-3d/"><img src="./assets/screenshots/algo-matrix-3d.jpg" width="145" alt="ALGO-MATRIX 3D"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/enciclopedia-algoritmos-big-o-3d"><b>enciclopedia-algoritmos-big-o-3d</b></a><br/>ALGO-MATRIX 3D: laboratorio interactivo de estructuras de datos y complejidad Big-O.</td>
+      <td align="center"><code>3D / JS</code><br/><code>Big-O</code></td>
+      <td align="center"><a href="https://juancitopena.github.io/enciclopedia-algoritmos-big-o-3d/"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/enciclopedia-algoritmos-big-o-3d">Repo</a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>10</b></td>
+      <td align="center" width="155"><a href="https://dragon-ball-project-react.vercel.app"><img src="./assets/thumbs/repo-10-dragonball-react.jpg" width="145" alt="Dragon Ball React"/></a></td>
+      <td><a href="https://github.com/JUANCITOPENA/dragon-ball-project_react"><b>dragon-ball-project_react</b></a><br/>★8 · SPA interactiva en React con consumo de API REST y despliegue productivo en Vercel.</td>
+      <td align="center"><code>React</code><br/><code>REST API</code></td>
+      <td align="center"><a href="https://dragon-ball-project-react.vercel.app"><b>Demo</b></a><br/><a href="https://github.com/JUANCITOPENA/dragon-ball-project_react">Repo</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -221,74 +292,76 @@
 
 ## 🎥 Top 10 Mejores Videos Educativos — Canal [@JuancitoDevV](https://www.youtube.com/@JuancitoDevV)
 
+> **Desarrollo Web · APIs & IA · Sistemas con .NET MAUI, C# & SQL Server · Power BI**
+
 <table align="center">
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=gW80fB4oMic">
-        <img src="https://img.youtube.com/vi/gW80fB4oMic/mqdefault.jpg" width="95%" alt="Introducción al Análisis de Datos con Power BI y SQL Server"/>
-        <br/><b>#1 · Introducción al Análisis de Datos con Power BI y SQL Server (Parte 1)</b>
+      <a href="https://www.youtube.com/watch?v=fGhXVi080a0">
+        <img src="https://img.youtube.com/vi/fGhXVi080a0/mqdefault.jpg" width="95%" alt="Sistema de Ventas CRUD y Login en .NET MAUI y SQL Server"/>
+        <br/><b>#1 · Sistema de Ventas: CRUD + Login en .NET MAUI y SQL Server desde Cero</b>
       </a>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=Xg7LF4TpY-c">
-        <img src="https://img.youtube.com/vi/Xg7LF4TpY-c/mqdefault.jpg" width="95%" alt="De Básico a Avanzado en Power BI End-to-End"/>
-        <br/><b>#2 · De Básico a Avanzado en Power BI: Proyectos End-to-End con Varias BD</b>
+      <a href="https://www.youtube.com/watch?v=pn4ZTSpeHwE">
+        <img src="https://img.youtube.com/vi/pn4ZTSpeHwE/mqdefault.jpg" width="95%" alt="CRUD en .NET MAUI con SQL Server y QuestPDF Arquitectura 3 Capas"/>
+        <br/><b>#2 · CRUD en .NET MAUI con SQL Server y QuestPDF — Arquitectura de 3 Capas</b>
       </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=i1Fs0Ufeboc">
-        <img src="https://img.youtube.com/vi/i1Fs0Ufeboc/mqdefault.jpg" width="95%" alt="Potencia tu Análisis de Datos con Power BI DAX y Power Query"/>
-        <br/><b>#3 · ¡Potencia tu Análisis con Power BI! Power Query, Medidas DAX y Tablas</b>
+      <a href="https://www.youtube.com/watch?v=SBBgtgDXx-0">
+        <img src="https://img.youtube.com/vi/SBBgtgDXx-0/mqdefault.jpg" width="95%" alt="Login Seguro en .NET MAUI y SQL Server con Roles"/>
+        <br/><b>#3 · Login Seguro en .NET MAUI + SQL Server — Autenticación con Roles</b>
       </a>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=kqwxlIPkx0s">
-        <img src="https://img.youtube.com/vi/kqwxlIPkx0s/mqdefault.jpg" width="95%" alt="Conoce Todo Sobre Excel"/>
-        <br/><b>#4 · ¡Conoce Todo Sobre Excel! Fórmulas Esenciales y Productividad</b>
+      <a href="https://www.youtube.com/watch?v=ESRd6tdpXQc">
+        <img src="https://img.youtube.com/vi/ESRd6tdpXQc/mqdefault.jpg" width="95%" alt="C# en Consola y Transición a .NET MAUI"/>
+        <br/><b>#4 · C# en Consola: Datos, Variables y Operadores + Transición a .NET MAUI</b>
       </a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=i_Iclo6_djg">
-        <img src="https://img.youtube.com/vi/i_Iclo6_djg/mqdefault.jpg" width="95%" alt="Panel Dinámico de Ventas en Excel Parte 1"/>
-        <br/><b>#5 · Diseñando un Panel Dinámico para Análisis de Ventas en Excel (Parte 1)</b>
-      </a>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=zDaLS3hrZE0">
-        <img src="https://img.youtube.com/vi/zDaLS3hrZE0/mqdefault.jpg" width="95%" alt="Dashboard en Excel Parte 2"/>
-        <br/><b>#6 · Transforma tus Datos: Dashboard Profesional en Excel (Parte 2)</b>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=Ezj9aN2xD7w">
-        <img src="https://img.youtube.com/vi/Ezj9aN2xD7w/mqdefault.jpg" width="95%" alt="Proyecto de Redes Cisco Parte 1"/>
-        <br/><b>#7 · Proyecto Completo de Redes: Router, Switch, DNS, Web, FTP, VoIP y RIP (Parte 1)</b>
-      </a>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=jbecZXNd8H4">
-        <img src="https://img.youtube.com/vi/jbecZXNd8H4/mqdefault.jpg" width="95%" alt="Proyecto de Redes Cisco Parte 2"/>
-        <br/><b>#8 · Proyecto Completo de Redes: Servidores, Telefonía IP y Enrutamiento RIP (Parte 2)</b>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=FScAZ5NIqSM">
-        <img src="https://img.youtube.com/vi/FScAZ5NIqSM/mqdefault.jpg" width="95%" alt="Login en C# y XAML"/>
-        <br/><b>#9 · Crea un Login Rápido en C# y XAML (Desarrollo Móvil .NET / Xamarin)</b>
-      </a>
-    </td>
     <td align="center" width="50%" valign="top">
       <a href="https://www.youtube.com/watch?v=l-O3jIt6eng">
-        <img src="https://img.youtube.com/vi/l-O3jIt6eng/mqdefault.jpg" width="95%" alt="Combinaciones de Teclas y Productividad"/>
-        <br/><b>#10 · Combinaciones de Teclas Esenciales para Desarrolladores y Analistas</b>
+        <img src="https://img.youtube.com/vi/l-O3jIt6eng/mqdefault.jpg" width="95%" alt="Gemini CLI Python Gemini API Agente de IA y App Web JS"/>
+        <br/><b>#5 · Gemini CLI + Python + Gemini API: Agente de IA y App Web en JavaScript</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=f5vtXo85XS4">
+        <img src="https://img.youtube.com/vi/f5vtXo85XS4/mqdefault.jpg" width="95%" alt="Interfaz Web Personalizada con API de Google HTML CSS JS"/>
+        <br/><b>#6 · Creando una Interfaz Web Personalizada con Google API (HTML, CSS y JS)</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=5KaP4W0kVEQ">
+        <img src="https://img.youtube.com/vi/5KaP4W0kVEQ/mqdefault.jpg" width="95%" alt="Tu Propia IA desde Cero con Gemini API"/>
+        <br/><b>#7 · Tu Propia IA desde Cero con Gemini API: Interfaz Cyberpunk, Voz y Datos</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=9Ran28Lw7T4">
+        <img src="https://img.youtube.com/vi/9Ran28Lw7T4/mqdefault.jpg" width="95%" alt="Dashboard 360 Web con JS HTML CSS Bootstrap ApexCharts"/>
+        <br/><b>#8 · Dashboard 360° Web con JavaScript, HTML5, CSS3, Bootstrap y ApexCharts</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=oYVpDZY9TGo">
+        <img src="https://img.youtube.com/vi/oYVpDZY9TGo/mqdefault.jpg" width="95%" alt="Crea Proyectos Web con IA Gemini y Despliega en Vercel"/>
+        <br/><b>#9 · Crea Proyectos Web con IA Gemini y Despliega en Vercel de Forma Segura</b>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=_jy5z4TwHKQ">
+        <img src="https://img.youtube.com/vi/_jy5z4TwHKQ/mqdefault.jpg" width="95%" alt="Dashboard de Inventario en Power BI DAX y Power Query"/>
+        <br/><b>#10 · Reto #1: Dashboard de Inventario en Power BI, DAX y Power Query</b>
       </a>
     </td>
   </tr>
